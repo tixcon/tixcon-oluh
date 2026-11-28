@@ -1,4 +1,4 @@
-#profile-title: гандон впн 
+#profile-title: грик гандон впн 
 #profile-description: сервера хуйня пошел нахуй
 #support-url: https://t.me/tixcon
 #profile-update-interval: 1
