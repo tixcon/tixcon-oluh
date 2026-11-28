@@ -4,7 +4,7 @@
 #profile-update-interval: 1
 #update-always: 1
 #hide-settings: 1
-#announce: ВНИМАНИЕ 37ct387we🇮🇱
+#announce: ВНИМАНИЕ сервера говно
 #announce-url: https://t.me/tixcon
 
 
@@ -21,3 +21,7 @@ vless://9fdec6be-b6b5-4f18-bac0-461cb7953ff0@2.27.26.142:443?flow=xtls-rprx-visi
 vless://7c768ae5-33eb-4460-b901-cffa40948c5f@144.31.249.159:2053?type=xhttp&security=reality&fp=firefox&sni=flsh.luna-nodes.com&pbk=4zpFl-kdSaBlWcL9tqunp9gQQRwNrpeua_OFx3oD7WI&sid=98383c4e8a3f1b74&path=%2F&host=144.31.249.159#🇫🇮 аыгрокывшщо
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.162.152.22:19999#🇫🇷 Франци я пидор 
 vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@178.248.236.229:443?flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=144.hexdey.com&pbk=_3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0&sid=d05a120d3506d2cc#🇩🇪 ютуб смотреть безплатна 
+vless://00000000-0000-0000-0000-000000000000@127.0.0.1:80?type=tcp&security=none#ниже спиженные с триалов и тд 
+vless://00000000-0000-0000-0000-000000000000@127.0.0.1:80?type=tcp&security=none#🇮🇱 🇮🇱их пока нет пошел нахуй 🇮🇱
+
+
