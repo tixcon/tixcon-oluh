@@ -1,10 +1,10 @@
-#profile-title: грик гандон впн 
+#profile-title: гандон впн 
 #profile-description: сервера хуйня пошел нахуй
 #support-url: https://t.me/tixcon
 #profile-update-interval: 1
 #update-always: 1
 #hide-settings: 1
-#announce: ВНИМАНИЕ сервера говно 
+#announce: ВНИМАНИЕ сервера говно а грик ГАНДОН 
 #announce-url: https://t.me/gandoneVPN
 
 
