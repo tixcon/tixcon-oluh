@@ -4,25 +4,47 @@
 #profile-update-interval: 1
 #update-always: 1
 #hide-settings: 1
-#announce: ВНИМАНИЕ сервера говно
-#announce-url: https://t.me/tixcon
+#announce: ВНИМАНИЕ сервера говно 
+#announce-url: https://t.me/gandoneVPN
 
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.201.129:19999#🇬🇧 ,hbnfybz gay porn
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@142.202.51.22:19999#🇬🇧 ,hbnfybz gay porn резерв
-vless://00000000-0000-0001-0000-000000000000@212.41.28.104:443?type=tcp&security=tls&fp=chrome&sni=akzvjfpucditncujua.fcloudservices.site&alpn=h2,http/1.1#рус сервер онли телеграм
-vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.240.11:445?type=grpc&security=reality&fp=firefox&sni=passport.yandex.ru&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&serviceName=grpc#рус сервак ток гемини 
-vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@178.248.236.229:443?flow=xtls-rprx-vision&type=tcp&security=reality&fp=chrome&sni=144.hexdey.com&pbk=_3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0&sid=d05a120d3506d2cc#🇩🇪 ГИТЛЕР
-vless://9a9f167d-b461-466f-be50-f0ffd598a6f8@de.ggssstreaming.ru:443?type=xhttp&security=reality&fp=chrome&sni=de.ggssstreaming.ru&pbk=n5lmV54wCCknNYie638Ug2NDO-WCqtqVo3Yb7IJ_YkI&sid=f49f0d53a52920da&path=%2Fee445bf63ce1%2F9a8d6ac6&host=de.ggssstreaming.ru&mode=auto#🇩🇪 ГИТЛЕР 2
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.176.204.18:19999#🇩🇪 ГИТЛЕР ss|tcp 
-vless://549766c3-fa5f-471e-8031-ffc1f8d5064f@94.183.164.96:8443?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=firefox&sni=tgnl.blog-forme.ru&pbk=qkwh_hd7pYmvQcABVy4IHMF9l_RtAOqqFqRhkRBVyQI&sid=e114741e080317d4#🇳🇱 пидорланды
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTppam9Vd2Zkbmt6N21YNHBXZGtTcG1FaXhUWkN0MlRSbTFKRHI0QlNhQkFXa0x4WUdvWEJIWGFkRktZNUQ1WmZvVlR3cXN4NDZqQ21FVURuUVVpekpEWXJNN0I1YW5obnU@news.bushyjenz.cyou:42878#🇳🇱 пидорланды 2
-vless://9fdec6be-b6b5-4f18-bac0-461cb7953ff0@2.27.26.142:443?flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=aq-1.global-cdn.org&pbk=HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8&sid=90f9d05bf95cb335#🇫🇮 ок
-vless://7c768ae5-33eb-4460-b901-cffa40948c5f@144.31.249.159:2053?type=xhttp&security=reality&fp=firefox&sni=flsh.luna-nodes.com&pbk=4zpFl-kdSaBlWcL9tqunp9gQQRwNrpeua_OFx3oD7WI&sid=98383c4e8a3f1b74&path=%2F&host=144.31.249.159#🇫🇮 аыгрокывшщо
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.162.152.22:19999#🇫🇷 Франци я пидор 
-vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@178.248.236.229:443?flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=144.hexdey.com&pbk=_3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0&sid=d05a120d3506d2cc#🇩🇪 ютуб смотреть безплатна 
+vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@217.60.57.76:8443?flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=glyphs.larchstatic.com&pbk=17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM&sid=c41e35299956dfb4#🇮🇹 париз
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@f2b773t.nl12.h1clayd.click:443?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=firefox&sni=f2b773t.nl12.h1clayd.click&pbk=SB5NkiJAVAUvgtYdPgv9OyrPay4EJqxhCYZxHK8pBwQ&sid=b1174b48b937c151#🇳🇱 пидорланды
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@ac08d6g.nl12.h1clayd.click:443?type=grpc&security=reality&fp=firefox&sni=ac08d6g.nl12.h1clayd.click&pbk=kGlpQIMjtHkUMv1D1uTNrupwZaPphFWMthH_jdlR3SQ&sid=203d76e52ac3e4d8&serviceName=08d7df2d29ab#🇳🇱 пидорланд2 
+vless://00000000-0000-0001-0000-000000000000@212.41.28.104:443?type=tcp&security=tls&fp=chrome&sni=akzvjfpucditncujua.fcloudservices.site&alpn=h2,http/1.1#telegram-only русс сервак
+vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@178.248.236.229:443?flow=xtls-rprx-vision&type=tcp&security=reality&fp=chrome&sni=144.hexdey.com&pbk=_3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0&sid=d05a120d3506d2cc#🇱🇹 ютуб сматреть 
+vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@178.248.236.229:443?flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=144.hexdey.com&pbk=_3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0&sid=d05a120d3506d2cc#🇩🇪ютуб смотрет ь2🇩🇪
+vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.215:8443?flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=durov.sky-vault.top&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&sid=3cbc3d737fb9c4af#🇩🇪 gaymini ai google
+vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@31.58.212.76:8443?flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=frames.larchstatic.com&pbk=wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM&sid=8c5d1aac44870976#%F0%9F%87%AA%F0%9F%87%AA+%D0%AD%D1%81%D1%82%D0%BE%D0%BD%D0%B8%D1%8F+Youtube
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.217:58509?sni=91.211.27.217#🇵🇱 Польf[f[f[f234rewyudfi
+hysteria2://d088405a-7e24-48c7-851d-5a4b48aa9e2e@162.35.33.192:34473?sni=asb.arlozhang.qzz.io#🇺🇸 росия юса 
+vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?type=ws&security=tls&fp=android&sni=sw-api.telemetryapi.org&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&alpn=http%252F1.1#🇩🇪 гитлер
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@136.234.36.150:443?flow=xtls-rprx-vision&type=tcp&security=reality&fp=qq&sni=49f2e4t.nl2.h1clayd.click&pbk=zzv2w3-MzC8jUCuZq8WrH9JQa6xVyZDofawm_zW250I&sid=817b6027890c4b91#🇬🇧 сво 1488 228
+
+
+
+
 vless://00000000-0000-0000-0000-000000000000@127.0.0.1:80?type=tcp&security=none#ниже спиженные с триалов и тд 
 #vless://00000000-0000-0000-0000-000000000000@127.0.0.1:80?type=tcp&security=none#🇮🇱 🇮🇱их пока нет пошел нахуй 🇮🇱
+vless://00000000-0000-0000-0000-000000000000@127.0.0.1:80?type=tcp&security=none#антижалости спиженные 20гб лимит \/\/\/
+vless://1c58e335-ad9b-4151-9379-091014cfcfc4@188.225.34.92.i-love-russia.online:443?type=ws&security=tls&fp=firefox&sni=188.225.34.92.i-love-russia.online&alpn=http/1.1#%F0%9F%87%AA%F0%9F%87%BA+%D0%91%D0%B5%D0%BB%D1%8B%D0%B5+%D1%81%D0%BF%D0%B8%D1%81%D0%BA%D0%B8+1
+vless://1c58e335-ad9b-4151-9379-091014cfcfc4@188.225.34.92.i-love-russia.online:443?type=xhttp&security=tls&fp=firefox&sni=188.225.34.92.i-love-russia.online&alpn=h2#%F0%9F%87%AA%F0%9F%87%BA+%D0%91%D0%B5%D0%BB%D1%8B%D0%B5+%D1%81%D0%BF%D0%B8%D1%81%D0%BA%D0%B8+2
+vless://1c58e335-ad9b-4151-9379-091014cfcfc4@188.225.73.241.i-love-russia.online:443?type=ws&security=tls&fp=firefox&sni=188.225.73.241.i-love-russia.online&alpn=http/1.1#%F0%9F%87%AA%F0%9F%87%BA+%D0%91%D0%B5%D0%BB%D1%8B%D0%B5+%D1%81%D0%BF%D0%B8%D1%81%D0%BA%D0%B8+3
+vless://1c58e335-ad9b-4151-9379-091014cfcfc4@188.225.73.241.i-love-russia.online:443?type=xhttp&security=tls&fp=firefox&sni=188.225.73.241.i-love-russia.online&alpn=h2#%F0%9F%87%AA%F0%9F%87%BA+%D0%91%D0%B5%D0%BB%D1%8B%D0%B5+%D1%81%D0%BF%D0%B8%D1%81%D0%BA%D0%B8+4
+vless://1c58e335-ad9b-4151-9379-091014cfcfc4@pulse.femboy.click:47604?flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=pulse.femboy.click&pbk=2TYL6doBQu_zZ0puffaozJlyRbr7PklUKyWAXoAoDw0&sid=5b0398fb9532c776#%F0%9F%87%AC%F0%9F%87%A7+%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B1%D1%80%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F
+hysteria2://1c58e335-ad9b-4151-9379-091014cfcfc4@pulse.femboy.click:47604?sni=pulse.femboy.click&alpn=h3#%F0%9F%87%AC%F0%9F%87%A7+%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B1%D1%80%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F+%D0%98%D0%B3%D1%80%D0%BE%D0%B2%D0%BE%D0%B9+%F0%9F%94%A5
+hysteria2://1c58e335-ad9b-4151-9379-091014cfcfc4@pulse.femboy.click:37635?sni=pulse.femboy.click&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1+%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B+%D0%98%D0%B3%D1%80%D0%BE%D0%B2%D0%BE%D0%B9+%F0%9F%94%A5
+
+
+
+vless://00000000-0000-0000-0000-000000000000@127.0.0.1:80?type=tcp&security=none#лапа впн хз чтото не ебу
+
+
+
+
+
+
+
 vless://d386afd9-6efc-47d9-8b71-2cd7a86114e1@cdn-kukla-31a9.hutsharing.com:443?type=xhttp&security=tls&fp=chrome&sni=cdn-kukla-31a9.hutsharing.com&path=%2Fuploadfiles%2F&host=cdn-kukla-31a9.hutsharing.com&mode=packet-up&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2Fuploadfiles%2F%22%2C%22xPaddingKey%22%3A%22_dc%22%2C%22xPaddingHeader%22%3A%22X-Cache%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%2C%22sessionIDTable%22%3A%22Base62%22%2C%22sessionIDLength%22%3A%2216-32%22%2C%22uplinkDataPlacement%22%3A%22header%22%2C%22scMaxEachPostBytes%22%3A%2212000-16000%22%7D#🇱🇻 шлюха впн 
 vless://d386afd9-6efc-47d9-8b71-2cd7a86114e1@188.72.110.4:443?type=xhttp&security=tls&fp=chrome&sni=cdn-kukla-31a9.hutsharing.com&path=%2Fuploadfiles%2F&host=cdn-kukla-31a9.hutsharing.com&mode=packet-up&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2Fuploadfiles%2F%22%2C%22xPaddingKey%22%3A%22_dc%22%2C%22xPaddingHeader%22%3A%22X-Cache%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%2C%22sessionIDTable%22%3A%22Base62%22%2C%22sessionIDLength%22%3A%2216-32%22%2C%22uplinkDataPlacement%22%3A%22header%22%2C%22scMaxEachPostBytes%22%3A%2212000-16000%22%7D#🇱🇻 шлюха впн 2
 vless://d386afd9-6efc-47d9-8b71-2cd7a86114e1@188.72.111.8:443?type=xhttp&security=tls&fp=chrome&sni=cdn-kukla-31a9.hutsharing.com&path=%2Fuploadfiles%2F&host=cdn-kukla-31a9.hutsharing.com&mode=packet-up&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2Fuploadfiles%2F%22%2C%22xPaddingKey%22%3A%22_dc%22%2C%22xPaddingHeader%22%3A%22X-Cache%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%2C%22sessionIDTable%22%3A%22Base62%22%2C%22sessionIDLength%22%3A%2216-32%22%2C%22uplinkDataPlacement%22%3A%22header%22%2C%22scMaxEachPostBytes%22%3A%2212000-16000%22%7D#🇱🇻 шлюха впн 3
